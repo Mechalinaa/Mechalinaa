@@ -1,16 +1,17 @@
-*Spending most of the time watching TV series, but from time to time doing something creative*
+## Hi, I'm Michalina
 
-<!--
-**Mechalinaa/Mechalinaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science (BEng) student at PJATK Gdańsk, specializing in Cybersecurity.
+Former Tester/Developer Intern at Carl Zeiss IQS Software R&D Center
+(Python, JavaScript, MongoDB, Git, Azure DevOps).
 
-Here are some ideas to get you started:
+### Projects
+- [sys-health-check](https://github.com/Mechalinaa/sys-health-check) – Python CLI for system health checks (in progress)
+- [Cinema-Booking-App](https://github.com/Mechalinaa/Cinema-Booking-App) – cinema booking web app in Java / Spring
+- [pistacjonka](https://github.com/Mechalinaa/pistacjonka) – study planner with Pomodoro, React + TypeScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech
+Python · Java · JavaScript · SQL · MongoDB · Git · Azure DevOps · Linux
+
+Currently learning: Docker, Kubernetes, GitHub Actions
+
+[LinkedIn](https://www.linkedin.com/in/michalina-lenska)
