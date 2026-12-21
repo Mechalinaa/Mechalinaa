@@ -1,7 +1,7 @@
 ## Hi, I'm Michalina
 
 Computer Science (BEng) student at **PJATK Gdańsk**, specializing in **Cybersecurity** (graduating Feb 2028).
-Looking for a software engineering internship in **test automation and validation tooling** in Gdańsk.
+I build backend software in **Python** and **Java** and test what I build.
 
 ### Experience
 
